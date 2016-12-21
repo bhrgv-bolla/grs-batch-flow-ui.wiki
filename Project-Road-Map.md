@@ -43,3 +43,17 @@ User functionality
        3. one form for searching for a job
        4. one form for filtering
 * forms should be declarative => Take a mongo schema definition and build a form from it. 
+
+
+## Release 1 ( By January 15th, 2017 )
+
+Should have 
+* way to add jobs and links.
+* way to filter jobs based on tags.
+* way to see more information about a job and a link on click.
+
+## Release 2 ( By January 30th, 2017 )
+
+Should have
+* way to identify a user ( SSO authentication ).
+* funny stats on contributions.
