@@ -25,7 +25,7 @@ Rest service to
 
 ***
 
-### MVP 3
+### MVP 3 ( Completed )
 
 Write React Component 
 * Pulls data by a call to the rest service from MVP2
