@@ -4,7 +4,7 @@ Welcome to the grs-batch-flow-ui wiki!
 
 ***
 
-### MVP 1 ( Delayed )
+### MVP 1 ( Done )
 
 Use the D3 V4 ( Latest version since it got more )
 At Least 10 jobs as nodes
@@ -13,7 +13,7 @@ And all the dependencies b/w those links
 
 ***
 
-### MVP 2
+### MVP 2 (Done)
 
 Persistence of these nodes and links.
 
@@ -25,7 +25,7 @@ Rest service to
 
 ***
 
-### MVP 3 ( Completed )
+### MVP 3 ( Done )
 
 Write React Component 
 * Pulls data by a call to the rest service from MVP2
@@ -33,16 +33,24 @@ Write React Component
 
 ***
 
-### MVP 4
+### MVP 4 (Done)
 
 User functionality
-* Check for an awesome form component following material UI principles for React
+* Check for an awesome form component following material UI principles for React (Redux forms)
 * Start writing forms for all the different permutations of end points
        1. one form for adding a job
        2. one form for adding a link
        3. one form for searching for a job
        4. one form for filtering
 * forms should be declarative => Take a mongo schema definition and build a form from it. 
+
+
+### MVP 5 
+
+* Sticky graph. (done)
+* Make all the forms as collapsable tabs.
+* Instead of rect. Can you try a new custom component based off of svg's rect? ( So that it will handle the informative events like dbl click.) While d3 handles the Viz events. ( More of drag and such ).
+* Filter on tags. Maintain a tags attribute and filter on those tags. ( What if the tag has job name (No). the search for a job name / a tag ( yes))
 
 
 ## Release 1 ( By January 15th, 2017 )
